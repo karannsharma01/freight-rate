@@ -1,0 +1,18 @@
+{
+  "train_rows": 48000,
+  "clean_train_rows": 47326,
+  "outlier_rows_filtered": 674,
+  "validation_rows": 12000,
+  "validation_pred_min": 186.65,
+  "validation_pred_median": 2072.035,
+  "validation_pred_max": 7002.58,
+  "december_pred_min": 824.9,
+  "december_pred_max": 879.99,
+  "stage2_coefficients_standardized": {
+    "intercept": -0.0006553084877376268,
+    "t_days": 0.01612436541719284,
+    "mi_clean": 0.02235490883434372,
+    "qend_ramp": 0.010314368414985634
+  },
+  "validation_metrics_available": true
+}
